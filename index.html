@@ -1,0 +1,84 @@
+---
+layout: default
+title: Home
+---
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-kicker"><span></span>NLP Research Lab &middot; IIIT Delhi &middot; Est. 2019</div>
+  <h1 class="hero-title">
+    <span class="fire-line">FLAME</span><br>
+    <span>LAB.</span>
+  </h1>
+  <div class="hero-bottom">
+    <p class="hero-desc">
+      We build cutting-edge <strong>Natural Language Processing</strong> systems that help machines understand human language &mdash; detecting misinformation, supporting mental health, and powering AI for social good at IIIT Delhi.
+    </p>
+    <div class="hero-ctas">
+      <a href="/research" class="btn-fire">Explore Research &rarr;</a>
+      <a href="/publications" class="btn-ghost">View Publications</a>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stat-cell sr"><div class="n">50+</div><div class="l">Publications</div></div>
+  <div class="stat-cell sr d1"><div class="n">20+</div><div class="l">Researchers</div></div>
+  <div class="stat-cell sr d2"><div class="n">6</div><div class="l">Research Domains</div></div>
+  <div class="stat-cell sr d3"><div class="n">5+</div><div class="l">Years Active</div></div>
+</div>
+
+<!-- RESEARCH HIGHLIGHTS -->
+<div class="home-section">
+  <div class="sec-label">Research Focus</div>
+  <h2 class="sec-h2">Where language<br><em>meets society</em></h2>
+  <div class="research-grid-2">
+    <div class="rg-card sr">
+      <div class="rg-num">01</div>
+      <div class="rg-title">AI in Mental Health</div>
+      <p class="rg-desc">Building NLP systems that detect distress signals in online communities, model behavioral traits, and support mental health at scale.</p>
+      <span class="rg-tag">PLOS ONE &middot; ACL &middot; EMNLP</span>
+    </div>
+    <div class="rg-card sr d1">
+      <div class="rg-num">02</div>
+      <div class="rg-title">Fake News &amp; Misinformation</div>
+      <p class="rg-desc">Robust fact-checking and claim verification systems that identify misinformation across languages and modalities.</p>
+      <span class="rg-tag">TheWebConf &middot; NAACL</span>
+    </div>
+    <div class="rg-card sr d2">
+      <div class="rg-num">03</div>
+      <div class="rg-title">Propaganda Detection</div>
+      <p class="rg-desc">Fine-grained identification of propaganda techniques in news, social media, and political discourse using contextual NLP.</p>
+      <span class="rg-tag">ACL &middot; COLING</span>
+    </div>
+    <div class="rg-card sr d3">
+      <div class="rg-num">04</div>
+      <div class="rg-title">Deception &amp; Sarcasm</div>
+      <p class="rg-desc">Detecting subtle linguistic cues of deception, irony, and sarcasm in text and multimodal content with explainability.</p>
+      <span class="rg-tag">NAACL 2025</span>
+    </div>
+  </div>
+  <div style="margin-top:14px; text-align:right">
+    <a href="/research" class="btn-ghost">All Research Areas &rarr;</a>
+  </div>
+</div>
+
+<!-- NEWS -->
+<div class="home-section" style="padding-top:0">
+  <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:24px">
+    <h2 class="sec-h2" style="margin-bottom:0; font-size:clamp(34px,4vw,60px)">Latest <em>News</em></h2>
+    <a href="/news" class="btn-ghost">All Updates &rarr;</a>
+  </div>
+  <div class="news-table sr">
+    {% for item in site.data.news limit:5 %}
+    <div class="news-row">
+      <div class="nr-date">{{ item.date }}</div>
+      <div class="nr-title">{{ item.title }} &mdash; <span>{{ item.body | truncate: 80 }}</span></div>
+      <span class="badge b-{{ item.badge }}">{{ item.badge_text }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</div>

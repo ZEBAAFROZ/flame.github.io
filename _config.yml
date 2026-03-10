@@ -1,0 +1,10 @@
+title: FLaMe Research Lab
+description: Frontier in Language Understanding and Neural Modeling — IIIT Delhi
+baseurl: ""
+url: "https://flamelab.iiitd.edu.in"
+permalink: pretty
+
+plugins:
+  - jekyll-feed
+
+markdown: kramdown

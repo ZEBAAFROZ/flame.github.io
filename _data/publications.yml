@@ -1,0 +1,69 @@
+- year: 2025
+  title: "Target-Augmented Shared Fusion-based Multimodal Sarcasm Explanation Generation"
+  authors: "FLaME Lab"
+  venue: "NAACL 2025"
+  badge: "NAACL"
+  tags: "2025 deception sarcasm"
+
+- year: 2025
+  title: "Web-based NLP Research on Misinformation and Fake News Detection at Scale"
+  authors: "FLaME Lab"
+  venue: "The Web Conference (TheWebConf) 2025 — Oral"
+  badge: "Oral"
+  tags: "2025 misinfo"
+
+- year: 2025
+  title: "Critical Behavioral Traits Foster Peer Engagement in Online Mental Health Communities"
+  authors: "FLaME Lab"
+  venue: "PLOS ONE · 2025"
+  badge: "PLOS ONE"
+  tags: "2025 mental"
+
+- year: 2024
+  title: "Counseling Summarization using NLP"
+  authors: "FLaME Lab"
+  venue: "EMNLP 2024 (Main Track)"
+  badge: "EMNLP"
+  tags: "2024 mental healthcare"
+
+- year: 2024
+  title: "Fine-grained Propaganda Technique Detection in News Articles"
+  authors: "FLaME Lab"
+  venue: "COLING 2024"
+  badge: "COLING"
+  tags: "2024 propaganda"
+
+- year: 2024
+  title: "Automatic Speech Recognition for Code-Mixed Hindi-English"
+  authors: "FLaME Lab"
+  venue: "Interspeech 2024"
+  badge: "Interspeech"
+  tags: "2024 code-mixed asr"
+
+- year: 2024
+  title: "Multimodal Claim Verification with Evidence Retrieval and Reasoning"
+  authors: "FLaME Lab"
+  venue: "ACL Findings 2024"
+  badge: "ACL"
+  tags: "2024 misinfo claims"
+
+- year: 2023
+  title: "Span-level Propaganda Detection with Discourse-aware Models"
+  authors: "FLaME Lab"
+  venue: "ACL 2023"
+  badge: "ACL"
+  tags: "2023 propaganda"
+
+- year: 2023
+  title: "Depression Detection from Social Media: A Multi-task Learning Approach"
+  authors: "FLaME Lab"
+  venue: "NAACL 2023"
+  badge: "NAACL"
+  tags: "2023 mental"
+
+- year: 2023
+  title: "Leveraging Graph Neural Networks for Fake News Detection in Social Networks"
+  authors: "FLaME Lab"
+  venue: "EMNLP 2023"
+  badge: "EMNLP"
+  tags: "2023 misinfo"

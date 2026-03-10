@@ -1,0 +1,41 @@
+---
+layout: default
+title: News
+---
+
+<div class="page-header">
+  <div class="pg-kicker">Lab Updates</div>
+  <h1>NEWS &amp;<br>UPDATES</h1>
+  <p>The latest from FLaMe Lab — paper acceptances, hiring announcements, talks, and awards.</p>
+</div>
+
+<div class="news-page">
+  <div class="news-grid sr">
+
+    {% assign featured = site.data.news | where: "featured", true | first %}
+    {% if featured %}
+    <div class="ng-card ng-featured">
+      <div class="ng-feat-img">{{ featured.icon }}</div>
+      <div class="ng-feat-body">
+        <div class="ng-feat-tag">Featured &middot; {{ featured.date }}</div>
+        <div class="ng-feat-title">{{ featured.title }}</div>
+        <p class="ng-body">{{ featured.body }}</p>
+      </div>
+    </div>
+    {% endif %}
+
+    {% for item in site.data.news %}
+      {% unless item.featured %}
+      <div class="ng-card">
+        <div class="ng-meta">
+          <span class="ng-date">{{ item.date }}</span>
+          <span class="badge b-{{ item.badge }}">{{ item.badge_text }}</span>
+        </div>
+        <div class="ng-title">{{ item.title }}</div>
+        <p class="ng-body">{{ item.body }}</p>
+      </div>
+      {% endunless %}
+    {% endfor %}
+
+  </div>
+</div>

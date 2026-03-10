@@ -1,0 +1,114 @@
+---
+layout: default
+title: People
+---
+
+<div class="page-header">
+  <div class="pg-kicker">Our People</div>
+  <h1>THE<br>TEAM</h1>
+  <p>A diverse group of researchers united by curiosity and a commitment to building NLP systems that matter.</p>
+</div>
+
+<div class="team-page">
+
+  <!-- FACULTY -->
+  <div class="subsec-title sr">Faculty</div>
+  {% for member in site.data.team.faculty %}
+  <div class="faculty-card sr">
+    <div class="fc-photo">
+      {% if member.image and member.image != "" %}
+        <img src="{{ member.image | relative_url }}" alt="{{ member.name }}">
+      {% else %}
+        <div class="initials">{{ member.initials }}</div>
+      {% endif %}
+    </div>
+    <div class="fc-info">
+      <div class="fc-name">{{ member.name }}</div>
+      <div class="fc-role">{{ member.role }}</div>
+      <p class="fc-bio">{{ member.bio }}</p>
+      <div class="fc-tags">
+        {% for tag in member.tags %}
+        <span class="fc-tag">{{ tag }}</span>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+
+  <!-- PHD -->
+  <div class="subsec-title sr" style="margin-top:48px">PhD Researchers</div>
+  <div class="students-grid sr">
+    {% for member in site.data.team.phd %}
+    <div class="student-card">
+      <div class="sc-photo">
+        {% if member.image and member.image != "" %}
+          <img src="{{ member.image | relative_url }}" alt="{{ member.name }}">
+        {% else %}
+          <div class="initials">{{ member.initials }}</div>
+        {% endif %}
+      </div>
+      <div class="sc-info">
+        <div class="sc-name">{{ member.name }}</div>
+        <div class="sc-deg">{{ member.degree }}</div>
+        <div class="sc-topic">{{ member.topic }}</div>
+        {% if member.joined %}<div class="sc-since">Since {{ member.joined }}</div>{% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- MS -->
+  <div class="subsec-title sr" style="margin-top:40px">MS Researchers</div>
+  <div class="students-grid sr">
+    {% for member in site.data.team.ms %}
+    <div class="student-card">
+      <div class="sc-photo">
+        {% if member.image and member.image != "" %}
+          <img src="{{ member.image | relative_url }}" alt="{{ member.name }}">
+        {% else %}
+          <div class="initials">{{ member.initials }}</div>
+        {% endif %}
+      </div>
+      <div class="sc-info">
+        <div class="sc-name">{{ member.name }}</div>
+        <div class="sc-deg">{{ member.degree }}</div>
+        <div class="sc-topic">{{ member.topic }}</div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- RA -->
+  <div class="subsec-title sr" style="margin-top:40px">Research Associates</div>
+  <div class="students-grid sr">
+    {% for member in site.data.team.ra %}
+    <div class="student-card">
+      <div class="sc-photo">
+        <div class="initials">{{ member.initials }}</div>
+      </div>
+      <div class="sc-info">
+        <div class="sc-name">{{ member.name }}</div>
+        <div class="sc-deg">Research Associate</div>
+        <div class="sc-topic">{{ member.role }}</div>
+        <div class="sc-since">Since {{ member.joined }}</div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- ALUMNI -->
+  <div class="subsec-title sr" style="margin-top:48px">Alumni</div>
+  <div class="alumni-table sr">
+    {% for member in site.data.team.alumni %}
+    <div class="al-row">
+      <div>
+        <div class="al-name">{{ member.name }}</div>
+        <div class="al-dest">{{ member.topic }}</div>
+      </div>
+      <div class="al-dest">{{ member.destination }}</div>
+      <div class="al-year">{{ member.year }}</div>
+    </div>
+    {% endfor %}
+  </div>
+
+</div>

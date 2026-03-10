@@ -1,0 +1,60 @@
+---
+layout: default
+title: Publications
+---
+
+<div class="page-header">
+  <div class="pg-kicker">Publications</div>
+  <h1>OUR<br>PAPERS</h1>
+  <p>Selected publications from FLaMe Lab appearing at top-tier NLP and AI venues.</p>
+</div>
+
+<div class="pub-page">
+  <div class="pub-filters">
+    <button class="pf-btn active" data-filter="all">All</button>
+    <button class="pf-btn" data-filter="2025">2025</button>
+    <button class="pf-btn" data-filter="2024">2024</button>
+    <button class="pf-btn" data-filter="2023">2023</button>
+    <button class="pf-btn" data-filter="mental">Mental Health</button>
+    <button class="pf-btn" data-filter="misinfo">Misinformation</button>
+    <button class="pf-btn" data-filter="propaganda">Propaganda</button>
+    <button class="pf-btn" data-filter="deception">Deception</button>
+  </div>
+
+  {% assign years = site.data.publications | map: "year" | uniq | sort | reverse %}
+  {% for year in years %}
+  <div class="pub-year-block" data-year="{{ year }}">
+    <div class="pub-year-label">{{ year }}</div>
+    {% for pub in site.data.publications %}
+      {% if pub.year == year %}
+      <div class="pub-entry" data-tags="{{ pub.tags }}">
+        <div>
+          <div class="pe-authors">{{ pub.authors }}</div>
+          <div class="pe-title">{{ pub.title }}</div>
+          <div class="pe-venue">{{ pub.venue }}</div>
+        </div>
+        <span class="pe-badge">{{ pub.badge }}</span>
+      </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% endfor %}
+</div>
+
+<script>
+document.querySelectorAll('.pf-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.pf-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('.pub-entry').forEach(entry => {
+      const tags = entry.dataset.tags || '';
+      entry.style.display = (f === 'all' || tags.includes(f)) ? 'grid' : 'none';
+    });
+    document.querySelectorAll('.pub-year-block').forEach(block => {
+      const visible = [...block.querySelectorAll('.pub-entry')].some(e => e.style.display !== 'none');
+      block.style.display = visible ? 'block' : 'none';
+    });
+  });
+});
+</script>

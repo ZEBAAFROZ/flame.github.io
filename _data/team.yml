@@ -1,0 +1,105 @@
+faculty:
+  - name: "Dr. Aditya Joshi"
+    role: "Assistant Professor, IIIT Delhi"
+    bio: "Leading the FLaME Lab's research in Natural Language Processing and computational linguistics. Research spans mental health, misinformation, propaganda detection, and multilingual NLP. Committed to advancing AI for social good and training the next generation of NLP researchers."
+    image: "assets/images/faculty.jpg"
+    initials: "AJ"
+    tags:
+      - NLP
+      - Mental Health AI
+      - Misinformation
+      - Propaganda
+      - Computational Linguistics
+
+phd:
+  - name: "Zeba Afroz"
+    degree: "PhD Student"
+    topic: "AI in Mental Health · Online Communities"
+    joined: "August 2020"
+    image: ""
+    initials: "ZA"
+
+  - name: "Abhishek Singh Yadav"
+    degree: "PhD Student"
+    topic: "Misinformation · Claim Verification"
+    joined: "August 2020"
+    image: ""
+    initials: "AY"
+
+  - name: "PhD Researcher"
+    degree: "PhD Student"
+    topic: "AI in Healthcare · Clinical NLP"
+    joined: "December 2023"
+    image: ""
+    initials: "R3"
+
+  - name: "PhD Researcher"
+    degree: "PhD Student"
+    topic: "Deception · Propaganda"
+    joined: "October 2024"
+    image: ""
+    initials: "R4"
+
+  - name: "PhD Researcher"
+    degree: "PhD Student"
+    topic: "Propaganda Detection"
+    joined: "December 2024"
+    image: ""
+    initials: "R5"
+
+ms:
+  - name: "Palaash Sen"
+    degree: "MS Student"
+    topic: "Multimodal Learning"
+    image: ""
+    initials: "PS"
+
+  - name: "Harshit Choudhary"
+    degree: "MS Student"
+    topic: "Claim Verification"
+    image: ""
+    initials: "HC"
+
+  - name: "Mohammad Kaif"
+    degree: "MS Student"
+    topic: "Knowledge-graph Distillation"
+    image: ""
+    initials: "MK"
+
+  - name: "Jyotirmaya Singh"
+    degree: "MS Student"
+    topic: "Propaganda Detection"
+    image: ""
+    initials: "JS"
+
+ra:
+  - name: "Research Associate"
+    role: "COIL-D (Liaison Officer)"
+    joined: "December 2024"
+    initials: "RA1"
+
+  - name: "Research Associate"
+    role: "COIL-D (Technical)"
+    joined: "January 2025"
+    initials: "RA2"
+
+  - name: "Research Associate"
+    role: "COIL-D (Linguistics)"
+    joined: "January 2025"
+    initials: "RA3"
+
+alumni:
+  - name: "MS Alumni"
+    topic: "Sentiment Analysis & Opinion Mining"
+    destination: "Industry"
+    year: "2023"
+
+  - name: "MS Alumni"
+    topic: "Offensive Language Detection"
+    destination: "PhD Program Abroad"
+    year: "2023"
+
+  - name: "MS Alumni"
+    topic: "Low-Resource NLP"
+    destination: "ML Engineer"
+    year: "2022"
